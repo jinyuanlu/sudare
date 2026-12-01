@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "^1.2.4",
+    "@cloudflare/workers-oauth-provider": "^1.4.0",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@simplewebauthn/server": "^14.1.0",
     "@sudare/protocol": "workspace:*",
